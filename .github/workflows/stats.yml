@@ -31,7 +31,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=uncommonde4th&layout=compact&theme=tokyonight&hide=makefile,cmake
+          options: username=uncommonde4th&layout=compact&theme=tokyonight&hide=makefile,cmake,jupyter%20notebook
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
